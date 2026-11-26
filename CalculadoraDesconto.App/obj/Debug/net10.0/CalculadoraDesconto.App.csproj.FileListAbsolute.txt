@@ -1,0 +1,14 @@
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\bin\Debug\net10.0\CalculadoraDesconto.App.exe
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\bin\Debug\net10.0\CalculadoraDesconto.App.deps.json
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\bin\Debug\net10.0\CalculadoraDesconto.App.runtimeconfig.json
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\bin\Debug\net10.0\CalculadoraDesconto.App.dll
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\bin\Debug\net10.0\CalculadoraDesconto.App.pdb
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\obj\Debug\net10.0\CalculadoraDesconto.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\obj\Debug\net10.0\CalculadoraDesconto.App.AssemblyInfoInputs.cache
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\obj\Debug\net10.0\CalculadoraDesconto.App.AssemblyInfo.cs
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\obj\Debug\net10.0\CalculadoraDesconto.App.csproj.CoreCompileInputs.cache
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\obj\Debug\net10.0\CalculadoraDesconto.App.dll
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\obj\Debug\net10.0\refint\CalculadoraDesconto.App.dll
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\obj\Debug\net10.0\CalculadoraDesconto.App.pdb
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\obj\Debug\net10.0\CalculadoraDesconto.App.genruntimeconfig.cache
+C:\Users\panda\Desktop\Nova pasta\CalculadoraDesconto\CalculadoraDesconto.App\obj\Debug\net10.0\ref\CalculadoraDesconto.App.dll
